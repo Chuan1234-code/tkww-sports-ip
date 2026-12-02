@@ -1524,7 +1524,7 @@ button {
 }
 
 .roadmap-step > div {
-  margin-top: auto;
+  margin-top: 40px;
 }
 
 .roadmap-step > div > p:last-child {
