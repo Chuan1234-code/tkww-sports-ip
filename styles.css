@@ -3186,6 +3186,17 @@ button {
   font-size: 12px;
 }
 
+@media (min-width: 901px) {
+  .creator-case-featured
+    .creator-case-copy
+    > p:not(.creator-case-kicker):not(.creator-position):not(.creator-metric):not(.creator-learn),
+  .creator-case-portrait
+    .creator-case-copy
+    > p:not(.creator-case-kicker):not(.creator-position):not(.creator-metric):not(.creator-learn) {
+    min-height: 72px;
+  }
+}
+
 .creator-overseas {
   margin: 112px calc(-1 * var(--page-pad)) 0;
   padding: 80px var(--page-pad);
